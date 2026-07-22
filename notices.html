@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width,initial-scale=1">
+    <title>Notices | GEC West Champaran</title>
+    <link rel="stylesheet" href="style.css">
+  </head>
+  <body>
+    <header class="navbar">
+      <div class="shell">
+        <a class="brand" href="index.html">
+          <span class="brand-mark">GEC</span>
+          <span>Government Engineering College<small>WEST CHAMPARAN · BIHAR</small></span>
+        </a>
+        <button class="menu" aria-label="Open menu">☰</button>
+        <nav class="navlinks">
+          <a href="index.html">Home</a>
+          <a href="Aboutus.html">About</a>
+          <a href="academics.html">Academics</a>
+          <a class="active" href="notices.html">Notices</a>
+          <a href="enquiry.html">Enquiry</a>
+          <a href="feedback.html">Feedback</a>
+        </nav>
+      </div>
+    </header>
+    <main>
+      <section class="page-hero">
+        <div class="shell">
+          <span class="eyebrow">Announcements</span>
+          <h1>Notice board</h1>
+          <p>Official updates, academic information and student announcements.</p>
+        </div>
+      </section>
+      <section class="content">
+        <div class="shell notice-list">
+          <div id="uploaded-notices" aria-live="polite"></div>
+          <section class="admin-notice-panel" data-admin-code="gec-admin-2026">
+            <div class="admin-notice-heading">
+              <span class="eyebrow" style="color:#1168a8">Administrator access</span>
+              <h2>Upload a notice PDF</h2>
+              <p>Only authorised administrators can add, edit, or delete notices.</p>
+            </div>
+            <form class="admin-login-form">
+              <label for="admin-code">Administrator access code</label>
+              <div class="admin-login-fields">
+                <input id="admin-code" type="password" autocomplete="current-password" required>
+                <button class="button" type="submit">Unlock upload</button>
+              </div>
+              <p class="admin-error" role="alert"></p>
+            </form>
+            <form class="notice-upload-form" hidden>
+              <div class="field-grid">
+                <div>
+                  <label for="notice-title">Notice title</label>
+                  <input id="notice-title" type="text" required>
+                </div>
+                <div>
+                  <label for="notice-category">Category</label>
+                  <select id="notice-category" required>
+                    <option value="ACADEMIC">Academic</option>
+                    <option value="ADMIN">Administration</option>
+                    <option value="STUDENTS">Students</option>
+                  </select>
+                </div>
+              </div>
+              <label for="notice-pdf">PDF file</label>
+              <input id="notice-pdf" type="file" accept="application/pdf,.pdf">
+              <button class="button" type="submit">Publish notice PDF</button>
+              <button class="button button-outline cancel-edit" type="button" hidden>Cancel edit</button>
+              <p class="upload-success" role="status"></p>
+            </form>
+          </section>
+        </div>
+      </section>
+    </main>
+    <footer class="footer">
+      <div class="shell copyright">© 2026 Government Engineering College, West Champaran.</div>
+    </footer>
+    <script src="script.js"></script>
+  </body>
+</html>
